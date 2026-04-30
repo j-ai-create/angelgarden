@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Angel's Garden - Explore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin:0; 
+      background: url(images/Background.png); 
+      background-size: cover;
+      color:#3e3e3e; 
+    }
+
+    .logo-title { 
+      display:flex; 
+      align-items:center; 
+      font-family:'Press Start 2P', cursive; 
+      font-size:1.2em; 
+      color:#d9cbb3; 
+    }
+
+    .logo-title img { 
+      height:40px; 
+      margin-right:10px; 
+    }
+
+    nav a { 
+      margin:0 10px; 
+      text-decoration:none; 
+      color:#d9cbb3; 
+      font-weight:bold; 
+    }
+
+    nav a:hover { 
+      text-decoration:underline; 
+    }
+
+    main { padding:2em; 
+      display:flex; 
+      flex-wrap:wrap; 
+      gap:1em; 
+      justify-content:center; 
+      font-family:'Press Start 2P', cursive; 
+      text-align: center;}
+
+    section { 
+      background:#c9b79c; 
+      padding:1em; 
+      border-radius:8px; 
+      flex:1 1 250px; 
+    }
+
+    @media (max-width:600px) {
+      .header-container { flex-direction:column; text-align:center; }
+      nav { margin-top:10px; }
+      nav a { display:block; margin:8px 0; }
+      main { flex-direction:column; padding:1em; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <img src="images/Angel's Garden Logo.png" alt="Angel's Garden Logo">
+        <span>Angel's Garden</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="explore.html">Explore</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <style>
+    header { 
+      background:#485a2b; 
+      color:#fff; 
+      padding:1em; 
+      width: 100%;
+    }
+          
+    .header-container { 
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+    }
+  </style>
+  
+  <main>
+    <section>
+      <h2>WELCOME TO THE GARDEN</h2>
+      <p>Come frolic through my garden. Here lies the type of flowers (creative endeavors) this website offers...</p>
+    </section>
+  </main>
+
+    
+  <center><img src = "images/biking.gif" alt="Biking"></center>
+  <br><hr>
+
+<div class="gallery" 
+     style="display:flex; flex-direction:column; align-items:flex-start; width:95%; margin:2rem auto;">
+
+  <!-- Book Covers -->
+  <div style="margin-bottom:30px; text-align:center; width:100%;">
+    <img id="services" src="images/Book Covers.png" alt="Book Covers"
+         style="width:100%; max-width:1200px; border-radius:12px;">
+    <br>
+    <a href="bcovers.html" 
+       style="display:inline-block; margin-top:10px; padding:10px 20px; background:#485a2b; color:#fff; text-decoration:none; border-radius:6px; font-family:'Press Start 2P', cursive;">
+       View Book Covers
+    </a>
+  </div>
+
+  <!-- Posters -->
+  <div style="margin-bottom:30px; text-align:center; width:100%;">
+    <img id="services" src="images/Poster.png" alt="Posters"
+         style="width:100%; max-width:1200px; border-radius:12px;">
+    <br>
+    <a href="poster.html" 
+       style="display:inline-block; margin-top:10px; padding:10px 20px; background:#485a2b; color:#fff; text-decoration:none; border-radius:6px; font-family:'Press Start 2P', cursive;">
+       View Posters
+    </a>
+  </div>
+</div>
+
+
+  
+
+  <footer>
+    <p>&copy; 2026 Angel's Garden | rntnft@gmail.com</p>
+  </footer>
+  <style>
+  footer {
+    background:#485a2b;
+    color:#fff;
+    text-align:center;
+    padding:1em;
+    left:0;
+    width:100%;          /* Stretches across the page */
+  }
+</style>
+
+</body>
+</html>
